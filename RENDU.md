@@ -78,7 +78,8 @@
 
 ---
 
-**Score obtenu avec `./scripts/check.sh` :** 18 / 18
+**Score obtenu avec `./scripts/check.sh` :** 18 / 18 (le premier test mettait 17/18 car il y a le mot 'TODO' en commentaire dans l'en-tête du fichier deployment.yaml).
+
 ```
 @KOR0N ➜ /workspaces/atelier-kubernetes (main) $ ./scripts/check.sh
 
